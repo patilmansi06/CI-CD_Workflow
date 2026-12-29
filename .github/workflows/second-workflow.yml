@@ -1,0 +1,16 @@
+name: Second Workflow
+
+on: push
+
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: welcome
+        run: echo "starting the cicd workflow"
+
+  bye-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: bye
+        run: echo "ending the cicd workflow"
